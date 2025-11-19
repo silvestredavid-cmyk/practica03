@@ -1,0 +1,7 @@
+venv/
+.venv/
+school.db
+tutorial.db
+blog.db
+__pycache__/
+.env
